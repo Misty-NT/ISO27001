@@ -1,3 +1,17 @@
+
+# Access this computer from the network         *Administrators*, *Authenticated Users*  
+# Allow log on locally                          *Administrators*                         
+# Allow log on through Remote Desktop Services   *Administrators*, *Remote Desktop Users* 
+# Deny access to this computer from the network *Guests*, *Local account*                
+# Deny log on locally                            *Guests*                                 
+# Deny log on through Remote Desktop Services    *Guests*                                 
+# Log on as a service                          *Authorized service accounts only*       
+# Log on as a batch job                         *Scheduled-task-only accounts*           
+
+
+
+
+
 # Prevent printer driver installation
 Set-ItemProperty "HKLM:\Software\Policies\Microsoft\Windows NT\Printers" -Name "RestrictDriverInstallationToAdministrators" -Value 1 -Type DWord -Force
 
